@@ -14,8 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 const siteName = "Binary Converter";
-// NOTE: Replace with your custom production domain if using one.
-const siteUrl = "https://jibon4201.github.io/binary-to-text";
+const siteUrl = "https://binary-to-text-orcin.vercel.app";
 
 export const metadata: Metadata = {
   title: "Binary to Text Converter – Free Online Binary Translator",

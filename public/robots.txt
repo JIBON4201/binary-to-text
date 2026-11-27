@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jibon4201.github.io/binary-to-text/sitemap.xml
+Sitemap: https://binary-to-text-orcin.vercel.app/sitemap.xml
