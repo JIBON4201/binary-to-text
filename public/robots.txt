@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://binaryconverter.example.com/sitemap.xml
+Sitemap: https://jibon4201.github.io/binary-to-text/sitemap.xml
