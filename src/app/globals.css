@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #14213D;
+  --color-blue: #2563EB;
+  --color-blue-hover: #1D4ED8;
+  --color-gray-light: #F8FAFC;
+  --color-gray-border: #E5E7EB;
+}
+
+@theme inline {
+  --color-background: #ffffff;
+  --color-foreground: #14213D;
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: #14213D;
+  font-family: var(--font-geist-sans), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+textarea {
+  font-family: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
